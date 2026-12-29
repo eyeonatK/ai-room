@@ -1,0 +1,7 @@
+# 봇 토큰과 ID
+.env
+
+# 회의 원문과 AI 작업 결과
+workspace/
+
+__pycache__/
